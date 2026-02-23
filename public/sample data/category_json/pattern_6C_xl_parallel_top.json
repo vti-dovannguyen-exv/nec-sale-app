@@ -1,0 +1,149 @@
+{
+  "patternId": "6-C",
+  "patternName": "特大上段並列配置",
+  "description": "2 カテゴリボタン特大 (2×2) を上段に並列配置: Cat1(R1,C1) + Cat2(R1,C3)。4 カテゴリボタン大 (1×1) を下段に配置。全12スロット使用。",
+  "grid": {
+    "columns": 4,
+    "rows": 3,
+    "totalSlots": 12
+  },
+  "summary": {
+    "totalCategories": 6,
+    "buttonXL_2x2": 2,
+    "buttonL_1x1": 4,
+    "slotsUsed": 12,
+    "slotsEmpty": 0
+  },
+  "screenHeader": {
+    "title": {
+      "jp": "商品選択",
+      "en": "Select Product",
+      "cn": "选择商品",
+      "kr": "상품 선택"
+    },
+    "showBackButton": true,
+    "showLanguageSelector": true,
+    "defaultLanguage": "jp"
+  },
+  "categories": [
+    {
+      "order": 1,
+      "categoryCode": "CAT001",
+      "categoryName": { "jp": "丼もの", "en": "Donburi", "cn": "盖饭", "kr": "덮밥" },
+      "categoryImage": {
+        "jp": "/images/categories/donburi_jp.jpg",
+        "en": "/images/categories/donburi_en.jpg",
+        "cn": "/images/categories/donburi_cn.jpg",
+        "kr": "/images/categories/donburi_kr.jpg"
+      },
+      "buttonType": "カテゴリボタン特大",
+      "gridSize": { "colSpan": 2, "rowSpan": 2 },
+      "gridPosition": { "row": 1, "col": 1 },
+      "imageDisplayMode": "全体",
+      "backgroundColor": "#FFFFFF",
+      "fontColor": "#FFFFFF",
+      "fontSize": 28,
+      "displayStatus": "ON"
+    },
+    {
+      "order": 2,
+      "categoryCode": "CAT002",
+      "categoryName": { "jp": "定食", "en": "Set Meal", "cn": "套餐", "kr": "정식" },
+      "categoryImage": {
+        "jp": "/images/categories/teishoku_jp.jpg",
+        "en": "/images/categories/teishoku_en.jpg",
+        "cn": "/images/categories/teishoku_cn.jpg",
+        "kr": "/images/categories/teishoku_kr.jpg"
+      },
+      "buttonType": "カテゴリボタン特大",
+      "gridSize": { "colSpan": 2, "rowSpan": 2 },
+      "gridPosition": { "row": 1, "col": 3 },
+      "imageDisplayMode": "全体",
+      "backgroundColor": "#FFFFFF",
+      "fontColor": "#FFFFFF",
+      "fontSize": 28,
+      "displayStatus": "ON"
+    },
+    {
+      "order": 3,
+      "categoryCode": "CAT003",
+      "categoryName": { "jp": "おにぎり", "en": "Onigiri", "cn": "饭团", "kr": "주먹밥" },
+      "categoryImage": {
+        "jp": "/images/categories/onigiri_jp.jpg",
+        "en": "/images/categories/onigiri_en.jpg",
+        "cn": "/images/categories/onigiri_cn.jpg",
+        "kr": "/images/categories/onigiri_kr.jpg"
+      },
+      "buttonType": "カテゴリボタン大",
+      "gridSize": { "colSpan": 1, "rowSpan": 1 },
+      "gridPosition": { "row": 3, "col": 1 },
+      "imageDisplayMode": "全体",
+      "backgroundColor": "#FFFFFF",
+      "fontColor": "#FFFFFF",
+      "fontSize": 18,
+      "displayStatus": "ON"
+    },
+    {
+      "order": 4,
+      "categoryCode": "CAT004",
+      "categoryName": { "jp": "弁当", "en": "Bento", "cn": "便当", "kr": "도시락" },
+      "categoryImage": {
+        "jp": "/images/categories/bento_jp.jpg",
+        "en": "/images/categories/bento_en.jpg",
+        "cn": "/images/categories/bento_cn.jpg",
+        "kr": "/images/categories/bento_kr.jpg"
+      },
+      "buttonType": "カテゴリボタン大",
+      "gridSize": { "colSpan": 1, "rowSpan": 1 },
+      "gridPosition": { "row": 3, "col": 2 },
+      "imageDisplayMode": "全体",
+      "backgroundColor": "#FFFFFF",
+      "fontColor": "#FFFFFF",
+      "fontSize": 18,
+      "displayStatus": "ON"
+    },
+    {
+      "order": 5,
+      "categoryCode": "CAT005",
+      "categoryName": { "jp": "麺種", "en": "Noodles", "cn": "面类", "kr": "면류" },
+      "categoryImage": {
+        "jp": "/images/categories/noodles_jp.jpg",
+        "en": "/images/categories/noodles_en.jpg",
+        "cn": "/images/categories/noodles_cn.jpg",
+        "kr": "/images/categories/noodles_kr.jpg"
+      },
+      "buttonType": "カテゴリボタン大",
+      "gridSize": { "colSpan": 1, "rowSpan": 1 },
+      "gridPosition": { "row": 3, "col": 3 },
+      "imageDisplayMode": "全体",
+      "backgroundColor": "#FFFFFF",
+      "fontColor": "#FFFFFF",
+      "fontSize": 18,
+      "displayStatus": "ON"
+    },
+    {
+      "order": 6,
+      "categoryCode": "CAT006",
+      "categoryName": { "jp": "カレー", "en": "Curry", "cn": "咖喱", "kr": "카레" },
+      "categoryImage": {
+        "jp": "/images/categories/curry_jp.jpg",
+        "en": "/images/categories/curry_en.jpg",
+        "cn": "/images/categories/curry_cn.jpg",
+        "kr": "/images/categories/curry_kr.jpg"
+      },
+      "buttonType": "カテゴリボタン大",
+      "gridSize": { "colSpan": 1, "rowSpan": 1 },
+      "gridPosition": { "row": 3, "col": 4 },
+      "imageDisplayMode": "全体",
+      "backgroundColor": "#FFFFFF",
+      "fontColor": "#FFFFFF",
+      "fontSize": 18,
+      "displayStatus": "ON"
+    }
+  ],
+  "gridMap": [
+    ["CAT001", "CAT001", "CAT002", "CAT002"],
+    ["CAT001", "CAT001", "CAT002", "CAT002"],
+    ["CAT003", "CAT004", "CAT005", "CAT006"]
+  ]
+}
